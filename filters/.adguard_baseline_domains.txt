@@ -270,7 +270,6 @@ impactify.media
 in-jpn.com
 indexad.net
 indiegogo.jp
-infohimatalk77.net
 infotop.jp
 insiad.com
 ip.affiliate.dmm.com
@@ -279,7 +278,6 @@ j-a-net.jp
 jalan.net
 jobbox-front.mamastar.jp
 jp1media.com
-jpvire.com
 js.click-plus.net
 js.gazo.space
 js.glossom.jp
@@ -416,7 +414,6 @@ taggyad.jp
 tcs-asp.net
 textad.fc2.com
 textad.net
-thepsusiwho.com
 threeate.jp
 tm.r-ad.ne.jp
 tomonavi.xyz
@@ -463,4 +460,3 @@ yicha.jp
 zucks.net
 zucks.net.zimg.jp
 zxcvbnmasdfghjklqwertyuiop.work
-zzlles.com
