@@ -1,7 +1,7 @@
 ! Title: Wadoblock Custom Rules
 ! Description: Supplementary filter rules for Japanese sites, updated daily.
 ! Homepage: https://github.com/CDNB777/wadoblock-site
-! Last modified: 2026-12-11
+! Last modified: 2026-12-12
 ! Expires: 1 day
 
 ! =====================================================================
@@ -132,6 +132,8 @@
 ||promo-sp.com^
 
 ||da.flvcdn.net^
+
+||lnkx.one^
 
 ! --- Tracking ---
 ||b.hatena.ne.jp/entry/button/
