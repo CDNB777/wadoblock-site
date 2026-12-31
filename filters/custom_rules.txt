@@ -3,6 +3,9 @@
 ! Homepage: https://github.com/CDNB777/wadoblock-site
 ! Last modified: 2026-12-31
 ! Expires: 1 day
+! License: GPL-3.0 (https://www.gnu.org/licenses/gpl-3.0.html)
+!   Contains rules taken from AdGuard Japanese filter, (c) AdGuard Software Ltd.
+!   https://github.com/AdguardTeam/AdguardFilters
 
 ! =====================================================================
 ! Japanese Ad Networks (supplement to AdGuard Japanese filter)
@@ -10,10 +13,7 @@
 
 ! --- Fluct / Adingo ---
 ||fluct.jp^
-||adingo.jp^$domain=~109cinemas.net|~japan.techinsight.jp
-###fluct_overlay
-##.adingoFluctOverlay
-##.ad_adingo
+||adingo.jp^$third-party
 
 ! --- nend ---
 ||nend.net^
