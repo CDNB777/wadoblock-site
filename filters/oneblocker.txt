@@ -72,6 +72,9 @@ blog.esuteru.com##.azrank-sidebar
 5ch.net,5ch.io##.ad--infeed
 5ch.net,5ch.io##[class^="ad_"]
 
+! 広告を止めたあとに残る空の枠
+itainews.com,alfalfalfa.com,blog.esuteru.com##iframe[src=""]
+
 ! --- 日刊スポーツ ---
 nikkansports.com##iframe[id^="google_ads_iframe_"]
 
