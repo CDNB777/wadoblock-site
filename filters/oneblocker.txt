@@ -1,0 +1,87 @@
+! Title: oneblocker 追加ルール
+! Description: 公開フィルタで拾いきれない広告枠を、自分で確認して足したもの。公開フィルタの写しは入れない。
+! Homepage: https://cdnb777.github.io/wadoblock-site/support.html
+! Last modified: 2026-12-31
+! Expires: 1 day
+!
+! 書くときの決まり
+! - 会社の公式サイトも兼ねるドメインには $third-party を付ける（本人が開いたときは止めない。DNSブロックも対象外になる）
+! - .ad-area のような一般的なクラス名を全サイトで隠さない。サイトを絞る
+! - 個人利用限定のリスト（280blocker など）から写さない
+! - AdGuard / EasyList に既にあるルールは入れない
+
+! --- 国内の広告配信 ---
+||send.microad.jp^
+||microad.co.jp^$third-party
+||zucks.co.jp^$third-party
+||geniee.co.jp^$third-party
+||logly.co.jp^$third-party
+||adwell.app^$third-party
+||adring.net^$third-party
+||treasure-data.com^$third-party
+||sankei.click^
+||jpvire.com^
+##.nend_ad
+##.imobile_ad
+##.microad_ad
+##.zucks-ad
+##.geniee-ad
+##.amoad_frame
+##.logly-ad
+##.logly-lift
+
+! --- 海外・成人向けの広告配信 ---
+||tsstatic.com^$third-party
+||onclicmax.com^
+||lib.cdnlibjs.com^
+||cdn.bncloudfl.com^
+||js.juicyads.com^
+||adserver.juicyads.com^
+
+! --- 広告の計測・再訪問広告 ---
+||advg.jp^$third-party
+||d.line-scdn.net/n/line_tag/$third-party
+||analytics.twitter.com/i/adsct
+
+! --- 広告ブロック検知 ---
+||arm-data.dl.ad-shield.io^
+
+! --- ライブドアブログ ---
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.ad-area-b
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.ad-area-t
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.blog-ad
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.ad-center
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##div[class^="google-user-ad"]
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##div[id^="gad-fixed"]
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##div[class*="fluct-unit"]
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp###ad_rs
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.ninja-recommend-block
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.blogroll-wrapper
+blog.jp,livedoor.jp,livedoor.com,doorblog.jp##.blogroll-wrapper2
+
+! --- はちま起稿 ---
+blog.esuteru.com##.ad-siteRanking
+blog.esuteru.com##.ad-aside
+blog.esuteru.com##div.ad
+blog.esuteru.com##.ads-articleTop
+blog.esuteru.com##div[data-cptid]
+blog.esuteru.com##.azrank-sidebar
+
+! --- 5ch ---
+5ch.net,5ch.io##.ad--right
+5ch.net,5ch.io##.ad--infeed
+5ch.net,5ch.io##[class^="ad_"]
+
+! --- 日刊スポーツ ---
+nikkansports.com##iframe[id^="google_ads_iframe_"]
+
+! --- 動画・漫画 ---
+mangaraw.ac##div[id*="__clb-spot"]
+tokyomotion.net##.boost_footer
+tokyomotion.net##.junkHotTags
+tokyomotion.net##.exo_wrapper
+tokyomotion.net##[id*="exo-video-slider"]
+tokyomotion.net##iframe[id*="container-c39"]
+tokyomotion.net##iframe[id="exoIMFrame"]
+tokyomotion.net###exoCloseButton
+tokyomotion.net##iframe[src*="juicyads.com"]

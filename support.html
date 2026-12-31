@@ -3,130 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>サポート - 和ドブロック</title>
+    <title>サポート - oneblocker</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
-            max-width: 640px; margin: 0 auto; padding: 24px;
-            line-height: 1.8; color: #333; background: #f5f5f7;
-        }
-        h1 { color: #1B4965; font-size: 1.5em; margin-bottom: 0.5em; }
-        h2 { color: #1B4965; font-size: 1.2em; margin-top: 2em; margin-bottom: 0.5em;
-             border-bottom: 2px solid #1B4965; padding-bottom: 4px; }
-        .faq-item { background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; }
-        .faq-q { font-weight: bold; color: #1B4965; }
-        .faq-a { margin-top: 8px; }
-        .steps { background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; }
-        .step { display: flex; gap: 12px; margin: 12px 0; align-items: flex-start; }
-        .step-num {
-            background: #1B4965; color: #fff; width: 28px; height: 28px;
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            font-weight: bold; font-size: 14px; flex-shrink: 0;
-        }
-        .note { background: #FFF3CD; border-radius: 8px; padding: 12px; margin: 12px 0; font-size: 0.9em; }
-        .contact { background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; text-align: center; }
-        a { color: #1B4965; }
-        footer { text-align: center; margin-top: 2em; font-size: 0.8em; color: #888; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; color: #141414; background: #fff; line-height: 1.8; }
+        header { background: #F5C400; padding: 40px 24px 32px; }
+        header div, main, footer { max-width: 640px; margin: 0 auto; }
+        header p { font-weight: 600; }
+        h1 { font-size: 28px; line-height: 1.3; }
+        main { padding: 8px 24px 40px; }
+        h2 { font-size: 20px; margin: 40px 0 10px; }
+        h3 { font-size: 16px; margin: 24px 0 4px; }
+        p, ol, ul { margin-bottom: 12px; }
+        ol, ul { padding-left: 1.4em; }
+        a { color: #141414; }
+        footer { padding: 24px; font-size: 13px; color: #595959; border-top: 1px solid #ddd; }
     </style>
 </head>
 <body>
-    <h1>和ドブロック サポート</h1>
-    <p>Safari用 広告ブロッカー</p>
+    <header><div><p>oneblocker（旧 和ドブロック）</p><h1>サポート</h1></div></header>
+    <main>
+        <h2>最初の設定</h2>
+        <ol>
+            <li>設定アプリで「アプリ → Safari → 機能拡張」を開く（iOS 17 以前は「Safari → 機能拡張」）</li>
+            <li>oneblocker の3つ（広告、追跡 1、追跡 2）をすべてオンにする</li>
+            <li>アプリ内の広告も減らしたいときは、oneblocker を開いて「アプリ内の広告をブロック」をオンにする</li>
+        </ol>
+        <p>和ドブロックから更新した方は、追跡 1 と追跡 2 が新しく増えています。この2つをオンにしてください。</p>
 
-    <h2>初期設定</h2>
-    <div class="steps">
-        <div class="step">
-            <div class="step-num">1</div>
-            <div>和ドブロックアプリを開き、「フィルタをダウンロード」をタップ</div>
-        </div>
-        <div class="step">
-            <div class="step-num">2</div>
-            <div>iPhoneの「設定」→「アプリ」→「Safari」→「機能拡張」を開く</div>
-        </div>
-        <div class="step">
-            <div class="step-num">3</div>
-            <div>「和ドブロック」の項目をすべてオンにする（Content Blocker と Web Extension の両方）</div>
-        </div>
-        <div class="step">
-            <div class="step-num">4</div>
-            <div>Safariを完全に閉じて（アプリスイッチャーからも消す）、再度開く</div>
-        </div>
-    </div>
+        <h2>困ったとき</h2>
+        <h3>広告が消えない</h3>
+        <p>機能拡張の3つがオンか確かめて、アプリの「今すぐ更新」を押してください。それでも残るときは、ページの URL をメールで教えてください。</p>
+        <h3>サイトの表示が崩れる</h3>
+        <p>Safari の共有ボタンから「oneblocker で許可」を選ぶと、そのサイトでは広告ブロックが止まります。元に戻すには、アプリの「広告を消さないサイト」から消してください。</p>
+        <h3>アプリが動かない、画面が出ない</h3>
+        <p>「DNSブロックの設定 → ログ」で止まった接続先を探し、タップして許可してください。急ぎのときは「アプリ内の広告をブロック」をオフにすると、すぐ元に戻ります。</p>
+        <h3>VPN と表示される</h3>
+        <p>アプリ内の広告を止めるために、iOS の VPN の仕組みを端末の中だけで使っています。通信を外部のサーバーに中継することはありません。ほかの VPN アプリとは同時に使えません。</p>
 
-    <h2>よくある質問</h2>
+        <h2>消せない広告</h2>
+        <ul>
+            <li>YouTube の動画広告</li>
+            <li>X や Instagram の投稿に混ざる広告など、本来の内容と同じ配信元から届くもの</li>
+        </ul>
 
-    <div class="faq-item">
-        <p class="faq-q">Q. 広告がブロックされません</p>
-        <p class="faq-a">以下を順番に確認してください。<br>
-        1. 設定 → アプリ → Safari → 機能拡張 → 和ドブロックが「オン」<br>
-        2. アプリでフィルタが正常にダウンロードされている（「フィルタを更新」をタップ）<br>
-        3. Safariをアプリスイッチャーから完全に閉じて再度開く<br>
-        上記で解決しない場合は、iPhoneを再起動してみてください。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. 特定のサイトが正しく表示されません</p>
-        <p class="faq-a">一部のサイトでは広告ブロックにより表示が崩れる場合があります。アプリの「ホワイトリスト」画面で右上の「+」からそのサイトのドメイン（例: example.com）を追加すると、そのサイトでは広告ブロックが無効になります。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. 特定のサイトだけ広告を表示したい</p>
-        <p class="faq-a">アプリの「ホワイトリスト」機能をお使いください。ホワイトリストに追加したサイトでは広告ブロックが無効になり、サイト運営者を応援できます。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. フィルタはどのくらいの頻度で更新すればいいですか？</p>
-        <p class="faq-a">2週間に1回程度を推奨しています。アプリを開いて「フィルタを更新」をタップするだけです。最新の広告パターンに対応するため、定期的な更新をおすすめします。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. VPNは必要ですか？</p>
-        <p class="faq-a">いいえ、不要です。和ドブロックはSafariの機能拡張として動作するため、VPN接続は一切必要ありません。通信速度への影響もありません。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. バッテリーへの影響はありますか？</p>
-        <p class="faq-a">ほとんどありません。むしろ広告の読み込みがなくなるため、バッテリー消費が軽減される場合があります。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. Safari以外のブラウザ（Chrome、Firefoxなど）に対応していますか？</p>
-        <p class="faq-a">いいえ、Safariのみ対応しています。iOSの仕様により、広告ブロック機能拡張はSafariでのみ利用可能です。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. YouTube等の動画広告はブロックできますか？</p>
-        <p class="faq-a">YouTubeアプリ内の動画広告はブロックできません。Safariで再生するウェブページ上のバナー広告やポップアップ広告はブロックされます。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. 「広告ブロックを解除してください」と表示されます</p>
-        <p class="faq-a">和ドブロックは多くのサイトでこのような壁（アンチアドブロック）に自動で対応しています。もし壁が表示されて閲覧できない場合は、ホワイトリストにサイトを追加するか、下記メールアドレスまでサイト名をお知らせください。次回更新で対応いたします。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. 個人情報は収集されますか？</p>
-        <p class="faq-a">いいえ、一切収集しません。和ドブロックはネットワーク通信を行わず（フィルタダウンロード時を除く）、閲覧履歴やデータを外部に送信することはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p>
-    </div>
-
-    <div class="faq-item">
-        <p class="faq-q">Q. 対応しているiOSバージョンは？</p>
-        <p class="faq-a">iOS 16以降に対応しています。</p>
-    </div>
-
-    <h2>お問い合わせ</h2>
-    <div class="contact">
-        <p>上記で解決しない場合はお気軽にご連絡ください。</p>
-        <p>特定のサイトで広告が残っている場合、サイト名をお知らせいただければ次回更新で対応いたします。</p>
-        <p style="margin-top: 12px;">
-            <a href="mailto:wadoblock.support@gmail.com">wadoblock.support@gmail.com</a>
-        </p>
-    </div>
-
-    <footer>
-        <p><a href="privacy.html">プライバシーポリシー</a></p>
-        <p>&copy; 2026 CDNB</p>
-    </footer>
+        <h2>お問い合わせ</h2>
+        <p><a href="mailto:wadoblock.support@gmail.com">wadoblock.support@gmail.com</a></p>
+    </main>
+    <footer><a href="privacy.html">プライバシーポリシー</a> &copy; 2026 CDNB</footer>
 </body>
 </html>
