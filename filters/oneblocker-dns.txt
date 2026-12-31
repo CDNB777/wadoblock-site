@@ -1,0 +1,36 @@
+! Title: oneblocker アプリ内ブロック用
+! Description: アプリ内の広告ブロック（DNS）だけで使う、ドメイン単位の追加ルール。自分で通信を確認して足したもの。公開フィルタの写しは入れない。
+! Homepage: https://cdnb777.github.io/wadoblock-site/support.html
+! Last modified: 2027-01-01
+!
+! 書くときの決まり
+! - DNS はページやパスを見分けられない。止めてよいのは、広告・計測専用のドメインだけ
+! - 「||例^」はサブドメインも含む。「|例^」はその名前だけ
+! - 先に実際の記事ページで通信を取り、AdGuard DNS filter と AdGuard Japanese で止まらないものだけを足す
+
+! --- Ad-Shield（広告を出し直す仕組み）---
+! 読み込み元は html-load.com → fb.html-load.com → content-loader.com → fb.content-loader.com の順に試され、
+! 4つとも失敗すると警告画面になり、ページを再読み込みし続ける（2027-01-01 に確認）。4つ全部を止めてはいけない。
+! 先頭だけ止めると、オリコンの型では警告も広告も出ない。ほかの型では予備に切り替わり、今までと同じ表示になる。
+|html-load.com^
+
+! --- 国内 ---
+||ust-adc.com^
+||impact-ad.jp^
+||dsp.cartajp.com^
+||moviead.cdnext.stream.ne.jp^
+||gacraft.jp^
+
+! --- 海外 ---
+||rubiconproject.com^
+||crwdcntrl.net^
+||prebid.media.net^
+||s0.2mdn.net^
+||trvdp.com^
+||rtb.mx^
+||pxl.iqm.com^
+||mediagotechnology.com^
+||onedsp.inmobi.com^
+||ihasdsp.inmobi.com^
+||ssp.disqus.com^
+||acquire.unity3dusercontent.com^
