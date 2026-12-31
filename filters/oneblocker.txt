@@ -9,6 +9,8 @@
 ! - .ad-area のような一般的なクラス名を全サイトで隠さない。サイトを絞る
 ! - 個人利用限定のリスト（280blocker など）から写さない
 ! - AdGuard / EasyList に既にあるルールは入れない
+! - itainews.com、alfalfalfa.com、blog.esuteru.com に残る 336x280 の空の枠は隠さない。隠すと Ad-Shield が検知して
+!   「広告を許可してください」の画面に切り替わる（2026-12-31 に確認）
 
 ! --- 国内の広告配信 ---
 ||send.microad.jp^
@@ -71,12 +73,6 @@ blog.esuteru.com##.azrank-sidebar
 5ch.net,5ch.io##.ad--right
 5ch.net,5ch.io##.ad--infeed
 5ch.net,5ch.io##[class^="ad_"]
-
-! 広告を止めたあとに残る空の枠
-itainews.com,alfalfalfa.com,blog.esuteru.com##iframe[src=""]
-
-! --- 日刊スポーツ ---
-nikkansports.com##iframe[id^="google_ads_iframe_"]
 
 ! --- 動画・漫画 ---
 mangaraw.ac##div[id*="__clb-spot"]
