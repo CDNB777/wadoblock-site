@@ -39,6 +39,8 @@
 ||*.v.html-load.com^$hold
 ||*stg.content-loader.com^$hold
 ||*.v.content-loader.com^$hold
+! 朝日新聞・Ameba で使われている別の配信先（2027-01-01 に朝日の記事で確認。断ると広告が3つ戻り、待たせると0になる）
+||*cap.moderntomato.pro^$hold
 
 ! --- 国内 ---
 ||ust-adc.com^
