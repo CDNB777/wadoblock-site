@@ -13,6 +13,32 @@
 ! 4つとも失敗すると警告画面になり、ページを再読み込みし続ける（2027-01-01 に確認）。4つ全部を止めてはいけない。
 ! 先頭だけ止めると、オリコンの型では警告も広告も出ない。ほかの型では予備に切り替わり、今までと同じ表示になる。
 |html-load.com^
+! 出し直しの広告は「数字.（stg・v など）.html-load.com」から届く。「ない」と答えると警告に切り替わるので、
+! 返事の来ない宛先を教えて待たせる（$hold は oneblocker だけの指定。ほかのアプリでは無視される）。J-CAST とオリコンで確認。
+||0*.html-load.com^$hold
+||1*.html-load.com^$hold
+||2*.html-load.com^$hold
+||3*.html-load.com^$hold
+||4*.html-load.com^$hold
+||5*.html-load.com^$hold
+||6*.html-load.com^$hold
+||7*.html-load.com^$hold
+||8*.html-load.com^$hold
+||9*.html-load.com^$hold
+||0*.content-loader.com^$hold
+||1*.content-loader.com^$hold
+||2*.content-loader.com^$hold
+||3*.content-loader.com^$hold
+||4*.content-loader.com^$hold
+||5*.content-loader.com^$hold
+||6*.content-loader.com^$hold
+||7*.content-loader.com^$hold
+||8*.content-loader.com^$hold
+||9*.content-loader.com^$hold
+||*stg.html-load.com^$hold
+||*.v.html-load.com^$hold
+||*stg.content-loader.com^$hold
+||*.v.content-loader.com^$hold
 
 ! --- 国内 ---
 ||ust-adc.com^
