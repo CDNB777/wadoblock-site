@@ -14,7 +14,8 @@
 ! 先頭だけ止めると、オリコンの型では警告も広告も出ない。ほかの型では予備に切り替わり、今までと同じ表示になる。
 |html-load.com^
 ! 出し直しの広告は「数字.（stg・v など）.html-load.com」から届く。「ない」と答えると警告に切り替わるので、
-! 返事の来ない宛先を教えて待たせる（$hold は oneblocker だけの指定。ほかのアプリでは無視される）。J-CAST とオリコンで確認。
+! 返事の来ない宛先を教えて待たせる。数字の付かない fb.stg.html-load.com などは本体の読み込み先で、待たせるとページごと止まる（実機で確認）。
+! 待たせる指定（$hold は oneblocker だけの指定。ほかのアプリでは無視される）。J-CAST とオリコンで確認。
 ||0*.html-load.com^$hold
 ||1*.html-load.com^$hold
 ||2*.html-load.com^$hold
@@ -35,10 +36,6 @@
 ||7*.content-loader.com^$hold
 ||8*.content-loader.com^$hold
 ||9*.content-loader.com^$hold
-||*stg.html-load.com^$hold
-||*.v.html-load.com^$hold
-||*stg.content-loader.com^$hold
-||*.v.content-loader.com^$hold
 ! 朝日新聞・Ameba で使われている別の配信先（2027-01-01 に朝日の記事で確認。断ると広告が3つ戻り、待たせると0になる）
 ||*cap.moderntomato.pro^$hold
 
