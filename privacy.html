@@ -38,6 +38,7 @@
 
         <h2>アプリ内の広告ブロック（DNS）</h2>
         <p>この機能は初期状態ではオフです。オンにすると、iOS の VPN の仕組みを使って、接続先の名前（例: example.com）の問い合わせだけを端末の中で確認し、広告の配信元なら止めます。通信の中身を見ることも、開発者のサーバーに中継することもありません。</p>
+        <p>「すり抜けを防ぐ」をオンにした場合だけ、端末の全部の通信がこの機能を通ります。端末の中でそのまま本来の宛先へ送り直すだけで、中身の確認、記録、ほかの場所への送信はしません。この設定も初期状態ではオフです。</p>
         <ul>
             <li>広告以外の接続先の名前は、暗号化して Cloudflare または Google の DNS に問い合わせます。どちらを使うかは設定で選べます。つながらないときは、もう一方に問い合わせます。</li>
             <li>問い合わせを受けた会社での扱いは、各社の方針によります: <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a>、<a href="https://developers.google.com/speed/public-dns/privacy">Google</a></li>
