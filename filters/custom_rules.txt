@@ -1,7 +1,7 @@
 ! Title: Wadoblock Custom Rules
 ! Description: Supplementary filter rules for Japanese sites, updated daily.
 ! Homepage: https://github.com/CDNB777/wadoblock-site
-! Last modified: 2027-01-01
+! Last modified: 2027-01-02
 ! Expires: 1 day
 ! License: GPL-3.0 (https://www.gnu.org/licenses/gpl-3.0.html)
 !   Contains rules taken from AdGuard Japanese filter, (c) AdGuard Software Ltd.
